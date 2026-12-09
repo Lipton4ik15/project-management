@@ -2,23 +2,23 @@
 
 Замените `[[...]]` своими ссылками. Снимки загрузите в `screenshots/`.
 
-Репозиторий: [[ССЫЛКА_НА_СВОЙ_РЕПОЗИТОРИЙ]]
+Репозиторий: https://github.com/Lipton4ik15/project-management
 
-Проект: [[ССЫЛКА_НА_СВОЙ_ПРОЕКТ]]
+Проект: https://b24-3zkh4t.bitrix24.ru/workgroups/?c_element=left_menu&c_section=all_groups
 
-Источник требований: [[ССЫЛКА_НА_ЗАДАЧУ_ТЕМЫ_3]]
+Источник требований: https://b24-3zkh4t.bitrix24.ru/workgroups/group/1/tasks/task/view/4/
+Общая задача: https://b24-3zkh4t.bitrix24.ru/workgroups/group/1/tasks/task/view/11/
 
-Общая задача: [[ССЫЛКА_НА_ОБЩУЮ_ЗАДАЧУ]]
+А1: https://b24-3zkh4t.bitrix24.ru/workgroups/group/1/tasks/task/view/11/
 
-А1: [[ССЫЛКА_НА_А1]]
+А2: https://b24-3zkh4t.bitrix24.ru/company/personal/user/1/tasks/task/view/15/. 
 
-А2: [[ССЫЛКА_НА_А2]]
+Б: https://b24-3zkh4t.bitrix24.ru/workgroups/group/1/tasks/task/view/19/. 
 
-Б: [[ССЫЛКА_НА_Б]]
+В: https://b24-3zkh4t.bitrix24.ru/workgroups/group/1/tasks/task/view/21/
 
-В: [[ССЫЛКА_НА_В]]
 
-Г: [[ССЫЛКА_НА_Г]]
+Г: https://b24-3zkh4t.bitrix24.ru/workgroups/group/1/tasks/task/view/23/. Ответственный: 
 
 ## Скриншоты
 
